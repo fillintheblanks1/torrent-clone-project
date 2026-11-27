@@ -337,3 +337,18 @@ document.getElementById('uploadForm').addEventListener('submit', (e) => {
 
 renderPosters();
 renderTable();
+
+const themeToggleBtn = document.getElementById('themeToggleBtn');
+
+if (localStorage.getItem('0xday_theme') === 'light') {
+    document.body.classList.add('light-mode');
+    if (themeToggleBtn) themeToggleBtn.textContent = '[Theme: WHITE]';
+}
+
+if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+        const isLight = document.body.classList.toggle('light-mode');
+        localStorage.setItem('0xday_theme', isLight ? 'light' : 'dark');
+        themeToggleBtn.textContent = isLight ? '[Theme: WHITE]' : '[Theme: DARK]';
+    });
+}

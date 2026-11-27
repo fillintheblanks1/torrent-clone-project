@@ -113,3 +113,14 @@ body.custom-cursor-active .cursor-ring {
         opacity: 0;
     }
 }
+body.light-mode .cursor-ring {
+    border-color: rgba(20, 20, 20, 0.6);
+}
+
+body.light-mode .cursor-dot {
+    background-color: #1e7e34;
+}
+
+body.light-mode .cursor-coord {
+    color: #333333;
+}
